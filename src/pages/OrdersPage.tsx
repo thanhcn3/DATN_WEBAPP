@@ -7,7 +7,7 @@ import { getMyOrders, getOrderById } from '../api/orderApi';
 
 const STATUS_LABELS: Record<string, string> = {
   ALL: 'Tất cả',
-  PENDING: 'Chờ xử lý',
+  PENDING: 'Chờ xác nhận',
   CONFIRMED: 'Đã xác nhận',
   SHIPPING: 'Đang giao',
   DELIVERED: 'Đã giao',
